@@ -1,0 +1,22 @@
+name: Bug report
+description: Something on the site is broken or wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Leave out personal details, and don't report players here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
